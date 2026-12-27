@@ -5,7 +5,7 @@ import {
   HydrationBoundary,
   QueryClient,
 } from "@tanstack/react-query";
-import { fetchNoteById } from "@/lib/api/notes";
+import { fetchNoteById } from "@/lib/api";
 import { OG_IMAGE } from "@/lib/seo";
 import NoteDetailsClient from "./NoteDetails.client";
 
